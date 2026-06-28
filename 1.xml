@@ -1,8 +1,13 @@
+<Module>
+    <ModulePrefs title="classroom" />
+    <Content type="html">
+        <![CDATA[
 <!DOCTYPE html>
 <html lang="en-us">
 <head>
 <meta charset="utf-8"/>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<base href="https://cdn.jsdelivr.net/gh/Usonul/Rsp@084831b00268879e6f7a3e8fcd50f078d9cb0154/" />
 <title>Clicker</title>
 <style>
             html, body {
@@ -4078,3 +4083,6 @@
 </script>
 </body>
 </html>
+        ]]>
+    </Content>
+</Module>
